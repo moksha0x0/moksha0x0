@@ -1,6 +1,6 @@
 # Mohamed Qotb 👋
 
-## Software Developer | Python-Focused
+## Software Developer | Python • Web • Desktop Apps
 
 I am **Mohamed Qotb**, a **20-year-old Software Developer** with a strong technical focus on **Python** as my primary language. I use Python extensively across multiple domains, including automation, backend logic, and problem-solving.
 
